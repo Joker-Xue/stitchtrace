@@ -134,14 +134,20 @@ contacts narrower than the shrink margin.
 If you use StitchTrace, please cite the software release:
 
 > Lin, X. (2026). *StitchTrace: inference-free replay and error attribution for tiled instance
-> segmentation* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24384177
+> segmentation* (Version 1.0.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23602982
 
-All versions: https://doi.org/10.5281/zenodo.23602982 (version 1.0.0: https://doi.org/10.5281/zenodo.23602983).
+This DOI resolves to the latest version; each version has its own DOI on Zenodo
+(version 1.0.1: https://doi.org/10.5281/zenodo.24384177; version 1.0.0: https://doi.org/10.5281/zenodo.23602983).
 
 The recorded bundles and result tables of the accompanying paper are archived as:
 
 > Lin, X. (2026). *StitchTrace v1 experiment data: recorded tile-assembly bundles and results*
 > (Version v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23599583
+
+The replication on the external NuInsSeg H&E dataset (recorded bundles, untiled predictions, per-image results):
+
+> Lin, X. (2026). *StitchTrace replication data: recorded tile-assembly bundles on NuInsSeg H&E histology*
+> (Version ext-1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25164952
 
 Details of the accompanying paper will be added on publication. StitchTrace is released under the [MIT License](Licence.txt).
 Third-party packages, models and datasets keep their own licenses; copies of the relevant notices are in [docs/third-party](docs/third-party).

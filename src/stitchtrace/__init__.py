@@ -4,6 +4,6 @@ from .replay import replay
 from .policies import register_policy, available_policies, run_policy
 from .compare import compare, attribute
 from .errors import StitchTraceError
-__version__ = '1.0.1'
+__version__ = '1.0.2'
 __all__ = ['Bundle', 'canonical', 'measurements', 'replay', 'register_policy', 'available_policies',
            'run_policy', 'compare', 'attribute', 'StitchTraceError']

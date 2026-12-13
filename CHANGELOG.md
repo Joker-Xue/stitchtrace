@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.2 (2026-12-14)
+Documentation and citation metadata only; the code, bundles, schema, policies, replay and all results are
+identical to 1.0.1.
+
+- `examples/make_demo_bundle.py`: the docstring cited MouseLand/cellpose#1364 in error; it now refers to
+  MouseLand/cellpose#1480, as README and `policies.shrink_face` have since 1.0.1.
+- `CITATION.cff` and README cite the concept DOI of all versions (10.5281/zenodo.23602982), so that the
+  archived source of every release carries a resolvable DOI; the version DOIs of 1.0.1 and 1.0.0 are listed.
+- README and `.zenodo.json` link the archived data of the replication on NuInsSeg
+  (https://doi.org/10.5281/zenodo.25164952).
+
 ## 1.0.1 (2026-11-20)
 Bug fix and documentation corrections; bundles, schema, policies and replay are unchanged.
 

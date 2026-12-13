@@ -2,7 +2,7 @@
 
 Twelve discs on a 192 x 192 field are cut by a 64-pixel block grid exactly as a distributed driver
 packs per-block labels; the recorded edge list is empty, as produced by Cellpose 4.2.1.1 for 2D
-images (MouseLand/cellpose#1364). Usage: python make_demo_bundle.py OUTPUT_DIR
+images (cf. MouseLand/cellpose#1480). Usage: python make_demo_bundle.py OUTPUT_DIR
 """
 import sys
 from pathlib import Path

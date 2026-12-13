@@ -8,10 +8,11 @@ authors:
     email: 2406010123@hhu.edu.cn
     affiliation: "College of Computer Science and Software Engineering, Hohai University"
     orcid: "https://orcid.org/0009-0008-8616-5346"
-version: 1.0.1
-doi: 10.5281/zenodo.24384177
-# (1.0.0: doi 10.5281/zenodo.23602983, released 2026-10-24 UTC+8 / 2026-10-23 UTC on Zenodo)
-date-released: 2026-11-20
+version: 1.0.2
+# DOI of all versions (concept DOI); each version also has its own DOI on Zenodo
+# (1.0.1: 10.5281/zenodo.24384177; 1.0.0: 10.5281/zenodo.23602983, released 2026-10-24 UTC+8 / 2026-10-23 UTC)
+doi: 10.5281/zenodo.23602982
+date-released: 2026-12-14
 license: MIT
 repository-code: "https://github.com/Joker-Xue/stitchtrace"
 keywords:
